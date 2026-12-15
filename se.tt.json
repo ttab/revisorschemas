@@ -266,6 +266,18 @@
           "data": {
             "id": {"format":"int"}
           }
+        },
+        {
+          "name": "MediaManager category",
+          "description": "Same-as link to the MediaManager category.",
+          "declares": {"type":"mediamanager/category", "rel":"same-as"},
+          "maxCount": 1,
+          "attributes": {
+            "value": {}
+          },
+          "data": {
+            "id": {"format":"int"}
+          }
         }
       ]
     },
