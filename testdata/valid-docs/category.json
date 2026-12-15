@@ -20,6 +20,15 @@
         "id": "20000563"
       },
       "rel": "same-as"
+    },
+    {
+      "type": "mediamanager/category",
+      "title": "RES",
+      "value": "RES",
+      "data": {
+        "id": "698240"
+      },
+      "rel": "same-as"
     }
   ],
   "language": "sv-se"

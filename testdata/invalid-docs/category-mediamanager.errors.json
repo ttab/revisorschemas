@@ -1,0 +1,5 @@
+[
+  {
+    "error": "there must be 1 or less link where type is \"mediamanager/category\" and rel is \"same-as\""
+  }
+]
