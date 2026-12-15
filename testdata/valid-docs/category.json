@@ -23,7 +23,6 @@
     },
     {
       "type": "mediamanager/category",
-      "title": "RES",
       "value": "RES",
       "data": {
         "id": "698240"
