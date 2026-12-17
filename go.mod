@@ -4,8 +4,8 @@ go 1.26.5
 
 require (
 	github.com/google/go-cmp v0.7.0
-	github.com/ttab/newsdoc v1.1.0
-	github.com/ttab/revisor v1.0.3
+	github.com/ttab/newsdoc v1.1.1
+	github.com/ttab/revisor v1.0.4
 )
 
 require (
