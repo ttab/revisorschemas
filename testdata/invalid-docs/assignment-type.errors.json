@@ -1,0 +1,22 @@
+[
+  {
+    "entity": [
+      {
+        "refType": "attribute",
+        "name": "value"
+      },
+      {
+        "refType": "block",
+        "kind": "meta",
+        "type": "core/assignment-type"
+      },
+      {
+        "refType": "block",
+        "kind": "meta",
+        "index": 2,
+        "type": "core/assignment"
+      }
+    ],
+    "error": "must be one of: \"editorial-info\", \"factbox\", \"flash\", \"graphic\", \"live-streaming\", \"picture\", \"text\", \"timeless\", \"video\""
+  }
+]

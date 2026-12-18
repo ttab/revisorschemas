@@ -52,5 +52,15 @@
         }
       }
     }
+  ],
+  "enums": [
+    {
+      "match": "core://assignment-types",
+      "values": {
+        "factbox": {
+          "description": "An assignment that is fulfilled with a factbox"
+        }
+      }
+    }
   ]
 }
