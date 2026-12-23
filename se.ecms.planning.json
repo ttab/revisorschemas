@@ -218,6 +218,19 @@
               "data": {
                 "text": {}
               }
+            },
+            {
+              "name": "Media property",
+              "description": "A named value about the media produced for the assignment: pictures, video, graphics or audio. Integrations that deliver the media read these. Repeat the block to give a name several values.",
+              "declares": {
+                "type": "core/media-property"
+              },
+              "attributes": {
+                "name": {
+                  "enumReference": "core://media-properties"
+                },
+                "value": { "allowEmpty": true }
+              }
             }
           ],
           "links": [
@@ -279,6 +292,33 @@
               }
             },
             {
+              "name": "Category",
+              "description": "The category of the media produced for the assignment",
+              "declares": {
+                "type": "core/category",
+                "rel": "category"
+              },
+              "maxCount": 1,
+              "attributes": {
+                "uuid": {},
+                "uri": { "optional": true },
+                "title": {}
+              }
+            },
+            {
+              "name": "Place",
+              "description": "Where the media for the assignment is produced",
+              "declares": {
+                "type": "core/place",
+                "rel": "place"
+              },
+              "maxCount": 1,
+              "attributes": {
+                "uuid": {},
+                "title": {}
+              }
+            },
+            {
               "name": "Deliverable",
               "description": "A deliverable of the planning item",
               "declares": {
@@ -295,6 +335,12 @@
     }
   ],
   "enums": [
+    {
+      "name": "Media properties",
+      "description": "The names a core/media-property block can have. Declared empty: each customer's schema adds the names it uses.",
+      "declare": "core://media-properties",
+      "values": {}
+    },
     {
       "declare": "core://assignment-types",
       "values": {

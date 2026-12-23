@@ -17,10 +17,82 @@
             {
               "ref": "tt://slugline",
               "maxCount": 1
+            },
+            {
+              "match": {
+                "type": {"const": "core/media-property"},
+                "name": {"const": "restricted"}
+              },
+              "attributes": {
+                "value": {"format": "bool"}
+              }
+            },
+            {
+              "match": {
+                "type": {"const": "core/media-property"},
+                "name": {"const": "sport-package"}
+              },
+              "attributes": {
+                "value": {"format": "bool"}
+              }
+            },
+            {
+              "match": {
+                "type": {"const": "core/media-property"},
+                "name": {"const": "web-category"}
+              },
+              "attributes": {
+                "value": {"format": "bool"}
+              }
+            }
+          ],
+          "links": [
+            {
+              "match": {
+                "type": {"const": "core/author"},
+                "rel": {"const": "assignee"}
+              },
+              "data": {
+                "commission_code": {
+                  "description": "The commission code that applies for this person on this assignment, one of the codes on their author document.",
+                  "optional": true,
+                  "pattern": "^[0-9]+$"
+                }
+              }
             }
           ]
         }
       ]
+    }
+  ],
+  "enums": [
+    {
+      "name": "Media properties",
+      "description": "The media properties TT sets on an assignment.",
+      "match": "core://media-properties",
+      "values": {
+        "title": {
+          "description": "Title stamped on the media"
+        },
+        "description": {
+          "description": "Description stamped on the media"
+        },
+        "restricted": {
+          "description": "true when the media is restricted"
+        },
+        "instructions": {
+          "description": "Instructions sent with the media when it is restricted"
+        },
+        "keyword": {
+          "description": "A keyword for the media; one block per keyword"
+        },
+        "sport-package": {
+          "description": "true when the media belongs to the sport package"
+        },
+        "web-category": {
+          "description": "true when the media gets a web category, which is derived from the category"
+        }
+      }
     }
   ]
 }
