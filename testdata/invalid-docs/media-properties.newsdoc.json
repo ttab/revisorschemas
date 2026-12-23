@@ -1,0 +1,84 @@
+{
+  "uuid": "6f0c2a1e-5b7d-4c3a-9e2f-1d8b4a7c0e35",
+  "type": "core/planning-item",
+  "uri": "core://newscoverage/6f0c2a1e-5b7d-4c3a-9e2f-1d8b4a7c0e35",
+  "title": "Kronprinsessan i Lettland",
+  "meta": [
+    {
+      "type": "core/planning-item",
+      "data": {
+        "end_date": "2026-10-20",
+        "public": "false",
+        "start_date": "2026-10-20",
+        "tentative": "false",
+        "date_tz": "Europe/Stockholm"
+      }
+    },
+    {
+      "type": "core/newsvalue",
+      "value": "3"
+    },
+    {
+      "id": "5f3c2b1a-0d4e-4f6a-9b7c-8d2e1f0a3b4c",
+      "type": "core/assignment",
+      "title": "Bild: Kronprinsessan i Riga",
+      "data": {
+        "end_date": "2026-10-20",
+        "full_day": "true",
+        "public": "true",
+        "start_date": "2026-10-20",
+        "date_tz": "Europe/Stockholm",
+        "status": "started"
+      },
+      "meta": [
+        {
+          "type": "core/assignment-type",
+          "value": "picture"
+        },
+        {
+          "type": "core/media-property",
+          "name": "restricted",
+          "value": "yes"
+        },
+        {
+          "type": "core/media-property",
+          "name": "headline",
+          "value": "WEB_INRIKES"
+        }
+      ],
+      "links": [
+        {
+          "type": "core/author",
+          "rel": "assignee",
+          "role": "primary",
+          "uuid": "3b9f2c64-7a1d-4e58-b0c3-9d6e2f8a1b47",
+          "title": "Example Photographer",
+          "data": {
+            "commission_code": "staff"
+          }
+        },
+        {
+          "type": "core/category",
+          "rel": "category",
+          "uuid": "527e2c20-c01d-5a50-9874-448210b50286",
+          "title": "Kungligt"
+        },
+        {
+          "type": "core/category",
+          "rel": "category",
+          "uuid": "a57ebb30-c07d-592f-9504-4beff28ec7be",
+          "title": "Sport"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "uuid": "0730efa9-43f2-468d-979a-aaffc74d7582",
+      "type": "core/section",
+      "title": "Inrikes",
+      "rel": "section"
+    }
+  ],
+  "language": "sv-se"
+}

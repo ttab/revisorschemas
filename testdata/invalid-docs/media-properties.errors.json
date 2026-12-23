@@ -1,0 +1,76 @@
+[
+  {
+    "entity": [
+      {
+        "refType": "data attribute",
+        "name": "commission_code"
+      },
+      {
+        "refType": "block",
+        "kind": "link",
+        "type": "core/author",
+        "rel": "assignee"
+      },
+      {
+        "refType": "block",
+        "kind": "meta",
+        "index": 2,
+        "type": "core/assignment"
+      }
+    ],
+    "error": "\"staff\" must match \"^[0-9]+$\""
+  },
+  {
+    "entity": [
+      {
+        "refType": "block",
+        "kind": "meta",
+        "index": 2,
+        "type": "core/assignment"
+      }
+    ],
+    "error": "there must be 1 or less link where type is \"core/category\" and rel is \"category\""
+  },
+  {
+    "entity": [
+      {
+        "refType": "attribute",
+        "name": "value"
+      },
+      {
+        "refType": "block",
+        "kind": "meta",
+        "index": 1,
+        "type": "core/media-property"
+      },
+      {
+        "refType": "block",
+        "kind": "meta",
+        "index": 2,
+        "type": "core/assignment"
+      }
+    ],
+    "error": "invalid boolean value"
+  },
+  {
+    "entity": [
+      {
+        "refType": "attribute",
+        "name": "name"
+      },
+      {
+        "refType": "block",
+        "kind": "meta",
+        "index": 2,
+        "type": "core/media-property"
+      },
+      {
+        "refType": "block",
+        "kind": "meta",
+        "index": 2,
+        "type": "core/assignment"
+      }
+    ],
+    "error": "must be one of: \"description\", \"instructions\", \"keyword\", \"restricted\", \"sport-package\", \"title\", \"web-category\""
+  }
+]
